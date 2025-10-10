@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <font id="remixicon" horiz-adv-x="1200">
+    <font-face font-family="remixicon"
+      units-per-em="1200" ascent="1020"
+      descent="180" />
+    <missing-glyph horiz-adv-x="0" /><glyph glyph-name="gemini-fill"
+            unicode="&#xF53F;"
+            horiz-adv-x="1250" d="M1224.99 418.825C903.135 399.415 645.58 141.85 626.17 -180H623.82C604.41 141.85 346.855 399.415 25.01 418.825V421.1750000000001C346.855 440.5850000000001 604.41 698.1405 623.82 1020H626.17C645.58 698.1405 903.135 440.5850000000001 1224.99 421.1750000000001V418.825z" /></font></defs></svg>

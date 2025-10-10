@@ -7,19 +7,21 @@
 
 A Nature Website project using HTML and CSS3.
 
-<img width="1900" height="968" alt="Image" src="https://github.com/user-attachments/assets/7b7810dc-e9d8-4a66-bcb9-4d891576fbd3" />
+<img width="1901" height="970" alt="Image" src="https://github.com/user-attachments/assets/ebb8838c-06b7-419a-9fdf-9b10a3fe2ebc" />
 <br/>
-<img width="1898" height="971" alt="Image" src="https://github.com/user-attachments/assets/a08c0df8-4b08-4528-b2c1-0265e651fbef" />
+<img width="1898" height="965" alt="Image" src="https://github.com/user-attachments/assets/dc6ee189-0991-447b-9f42-c2c731ff655b" />
 <br/>
-<img width="1898" height="970" alt="Image" src="https://github.com/user-attachments/assets/8d2e8619-b7ec-4b8d-8e16-fc9a87c79010" />
+<img width="1898" height="968" alt="Image" src="https://github.com/user-attachments/assets/540bb272-bf6e-4544-b1d5-3a6faee4b6eb" />
 <br/>
-<img width="1897" height="968" alt="Image" src="https://github.com/user-attachments/assets/ee22efcf-ee6d-4433-8b34-242d98f07106" />
+<img width="1898" height="967" alt="Image" src="https://github.com/user-attachments/assets/1783a65e-43d0-4565-a7ee-4209f9f02e15" />
 <br/>
-<img width="1897" height="968" alt="Image" src="https://github.com/user-attachments/assets/1d690500-286b-44aa-bd58-66e93425fca0" />
+<img width="1897" height="967" alt="Image" src="https://github.com/user-attachments/assets/fcdc9426-7b8c-4040-8589-422ccbc4223f" />
 <br/>
-<img width="1895" height="970" alt="Image" src="https://github.com/user-attachments/assets/39cd6cb2-563d-4b4e-aeba-ff95ce00eb92" />
+<img width="1900" height="948" alt="Image" src="https://github.com/user-attachments/assets/1d0cc9ed-4971-41dd-8c55-34435c79b172" />
 <br/>
-<img width="1897" height="968" alt="Image" src="https://github.com/user-attachments/assets/01456354-8d17-4918-8797-aa8d59219dc3" />
+<img width="1897" height="942" alt="Image" src="https://github.com/user-attachments/assets/432249d0-1bff-4528-9331-44eda819bb44" />
+<br/>
+<img width="1900" height="962" alt="Image" src="https://github.com/user-attachments/assets/ba1a5b77-814c-4813-9898-1770e80c8f5b" />
 <br/>
 <br/>
 <p align="center">
@@ -39,14 +41,14 @@ A Nature Website project using HTML and CSS3.
 
 ## 📖 What I Learned
 - Better understanding of parenting importance
-- Practiced layering with Flex
+- layering with Flex
 - Improved hover effect styling
 - Using animations
 - Learned parallax & used it
 - Learnd view() & scroll() animations timeline
 
 ## 🧬 Credits
-Idea by : WebFlow
+Idea by : OnePageLove
 
 ## ✨ Coder
 MohammadReza Sedaghat

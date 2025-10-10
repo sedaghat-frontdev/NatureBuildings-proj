@@ -3,7 +3,7 @@
 </p>
 
 
-# 📽️ Nature Villa Building (Project)
+# 🌳🏡 Nature Villa Building (Project)
 
 A Nature Website project using HTML and CSS3.
 
@@ -23,7 +23,7 @@ A Nature Website project using HTML and CSS3.
 <br/>
 <br/>
 <p align="center">
-  <a href="" target="_blank">
+  <a href="https://sedaghat-frontdev.github.io/NatureBuildings-proj/" target="_blank">
     <img src="https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen?style=for-the-badge" alt="Live Demo"/>
   </a>
 </p>
@@ -34,6 +34,7 @@ A Nature Website project using HTML and CSS3.
 - Built with only HTML & CSS3
 - Hover and transition effects
 - Using HQ Images
+- Autoplay videos
 - Using scroll and view feature
 
 ## 📖 What I Learned
